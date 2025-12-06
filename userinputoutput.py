@@ -1,0 +1,10 @@
+
+fullname = input("Enter your full name :")
+print ("My full name is ",fullname)
+age = int(input("How old are your :"))
+print()
+print("I am ",age ,"years old")
+print()
+weight = float(input("Enter your weight ,eg, 69.87kg :"))
+print("weight :",weight ,"kg")
+print("--end--")
